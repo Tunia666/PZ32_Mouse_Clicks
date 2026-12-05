@@ -1,0 +1,1 @@
+const a=document.getElementById('area'),l=document.getElementById('log');a.onclick=()=>l.textContent='Клик';a.ondblclick=()=>l.textContent='Двойной клик';a.onmouseover=()=>l.textContent='Наведение';
