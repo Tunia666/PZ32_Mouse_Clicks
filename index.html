@@ -15,8 +15,16 @@
           <h2>Одинарный клик</h2>
           <p class="muted">Каждое нажатие добавляет один балл.</p>
           <div id="score" class="stat">0</div>
-          <button id="score-button" class="btn primary">Добавить балл</button>
+          <div class="controls">
+            <button id="score-button" class="btn primary" type="button">
+              Добавить балл
+            </button>
+            <button id="decrease-button" class="btn danger" type="button">
+              Уменьшить балл
+            </button>
+          </div>
         </section>
+
         <section class="panel">
           <h2>Двойной клик</h2>
           <p class="muted">Дважды нажмите на карточку.</p>
@@ -24,6 +32,7 @@
             Двойной щелчок меняет меня
           </button>
         </section>
+
         <section class="panel wide">
           <h2>Наведение мыши</h2>
           <div id="hover-zone" class="hover-zone">Наведите сюда курсор</div>
